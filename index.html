@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Emilio Aguinaldo College High School Tech Club</title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Emilio Aguinaldo College High School Tech Club</h1>
+
+        <p>Learn. Create. Innovate.</p>
+
+        <nav>
+
+            <a href="#about">About</a> |
+            <a href="#schedule">Schedule</a> |
+            <a href="#location">Location</a> |
+            <a href="#join">Join Us</a> |
+            <a href="#contact">Contact</a> |
+            <a href="https://www.eac.edu.ph/" target="_blank">
+                EAC Website
+            </a>
+
+        </nav>
+
+    </header>
+
+    <section id="about">
+
+        <h2>About the Tech Club</h2>
+
+        <p>
+            The
+            <strong>Emilio Aguinaldo College High School Tech Club</strong>
+            is a student organization for those who are interested in
+            <em>technology, programming, creativity, and innovation</em>.
+            The club helps students develop their skills through
+            technology-related activities and projects.
+        </p>
+
+        <h3>What We Offer</h3>
+
+        <ul>
+            <li>Coding Workshops</li>
+            <li>Web Development Activities</li>
+            <li>Robotics Activities</li>
+            <li>Technology Projects</li>
+        </ul>
+
+        <h3>How to Join</h3>
+
+        <ol>
+            <li>Fill out the Student Registration Form.</li>
+            <li>Choose your preferred technology interest.</li>
+            <li>Submit the registration form.</li>
+            <li>Attend the next Tech Club meeting.</li>
+        </ol>
+
+    </section>
+
+
+    <!-- WEEKLY SCHEDULE -->
+    <section id="schedule">
+
+        <h2>Weekly Schedule</h2>
+
+        <table border="1">
+
+            <!-- COLSPAN -->
+            <tr>
+                <th colspan="3">
+                    Tech Club Weekly Activities
+                </th>
+            </tr>
+
+
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Activity</th>
+            </tr>
+
+
+            <tr>
+                <td rowspan="2">Monday</td>
+                <td>8:00 AM - 10:00 AM</td>
+                <td>Coding Workshop</td>
+            </tr>
+
+            <tr>
+                <td>10:00 AM - 12:00 PM</td>
+                <td>Web Development</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>1:00 PM - 3:00 PM</td>
+                <td>Robotics Session</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>10:00 AM - 12:00 PM</td>
+                <td>Technology Project</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    
+    <section id="location">
+
+        <h2>Location</h2>
+
+        <p>
+            <strong>Emilio Aguinaldo College High School</strong>
+            <br>
+            1113-1117 San Marcelino Street
+            <br>
+            Paco, Manila 1007, Philippines
+        </p>
+
+        <h3>School Location Map</h3>
+
+        <iframe
+            src="https://www.google.com/maps?q=Emilio+Aguinaldo+College+High+School,+San+Marcelino+Street,+Manila&output=embed"
+            width="600"
+            height="400"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+
+    
+    <section id="join">
+
+        <h2>Tech Club Registration Form</h2>
+
+        <p>
+            Interested students can register using the form below.
+        </p>
+
+        <form action="save.html" method="GET">
+
+            <fieldset>
+
+                <legend>
+                    <strong>Student Information</strong>
+                </legend>
+
+
+                
+                <p>
+
+                    <label for="fname">
+                        Full Name:
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="text"
+                        id="fname"
+                        name="fname"
+                        placeholder="Enter your full name"
+                        required>
+
+                </p>
+
+
+                
+                <p>
+
+                    <label for="email">
+                        Email Address:
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </p>
+
+
+                <p>
+
+                    <label for="grade">
+                        Grade Level:
+                    </label>
+
+                    <br>
+
+                    <select
+                        id="grade"
+                        name="grade"
+                        required>
+
+                        <option value="">
+                            -- Select Grade Level --
+                        </option>
+
+                        <option value="11">
+                            Grade 11
+                        </option>
+
+                        <option value="12">
+                            Grade 12
+                        </option>
+
+                    </select>
+
+                </p>
+
+
+               
+                <p>
+
+                    <label>
+                        Interest:
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="coding"
+                        name="interest"
+                        value="coding"
+                        required>
+
+                    <label for="coding">
+                        Coding
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="robotics"
+                        name="interest"
+                        value="robotics">
+
+                    <label for="robotics">
+                        Robotics
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="design"
+                        name="interest"
+                        value="design">
+
+                    <label for="design">
+                        Design
+                    </label>
+
+                </p>
+
+
+
+                <p>
+
+                    <label for="message">
+                        Message:
+                    </label>
+
+                    <br>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Write your message here"
+                        rows="5"
+                        cols="40"
+                        required></textarea>
+
+                </p>
+
+
+                
+                <button type="submit">
+                    Submit
+                </button>
+
+            </fieldset>
+
+        </form>
+
+    </section>
+
+
+   
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            <strong>Tech Club</strong>
+            <br>
+            Emilio Aguinaldo College High School
+        </p>
+
+        <p>
+            1113-1117 San Marcelino Street,
+            Paco, Manila
+        </p>
+
+        <p>
+            <strong>Telephone:</strong>
+            (02) 8521-2710
+        </p>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>
+            <strong>
+                Emilio Aguinaldo College High School Tech Club
+            </strong>
+        </p>
+
+        <p>
+            Learn. Create. Innovate.
+        </p>
+
+        <p>
+            &copy; 2026 EAC High School Tech Club.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+                      </html>
